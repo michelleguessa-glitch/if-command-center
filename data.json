@@ -1912,17 +1912,6 @@
       "title": "Campus Exploration & Departure"
     },
     {
-      "_recordId": 338,
-      "allDay": true,
-      "details": "NYC Getaway \u2014 Fri Dec 4 to Sun Dec 6, 2026.\n\nHotel not yet reserved.",
-      "endAt": "2026-12-06",
-      "location": "New York, NY",
-      "owner": "Emanuel",
-      "startAt": "2026-12-04",
-      "timezone": "America/New_York",
-      "title": "NYC Getaway"
-    },
-    {
       "_recordId": 339,
       "allDay": false,
       "details": "Riverside: https://riverside.fm/studio/mercy-cast?t=7793368ea1168a0a6b71\n\n[Interview Questions](https://michelleguessa-glitch.github.io/if-command-center/mercycast-interview-questions-2026-11-06.pdf)\n\nVIDEO podcast interview: MercyCast with host Raleigh Sadler.\n\nAbout the show: The MercyCast is a podcast dedicated to learning the subtle art of compassion through the adversity of everyday life.",
@@ -1932,34 +1921,6 @@
       "startAt": "2026-11-06T09:00:00-06:00",
       "timezone": "America/Chicago",
       "title": "MercyCast Podcast"
-    },
-    {
-      "_recordId": 341,
-      "allDay": false,
-      "details": "Confirmation #HCN3TF\nDelta Air Lines DL1547\nDelta Air Lines DL0371",
-      "endAt": "2026-12-04T12:41:00-05:00",
-      "endTimezone": "America/New_York",
-      "location": null,
-      "owner": "Emanuel",
-      "startAt": "2026-12-04T05:20:00-06:00",
-      "status": "booked",
-      "timezone": "America/Chicago",
-      "title": "Flight to New York",
-      "traveler": "Emanuel"
-    },
-    {
-      "_recordId": 343,
-      "allDay": false,
-      "details": "Confirmation #HCN3TF\nDelta Air Lines DL2411",
-      "endAt": "2026-12-06T11:18:00-06:00",
-      "endTimezone": "America/Chicago",
-      "location": null,
-      "owner": "Emanuel",
-      "startAt": "2026-12-06T08:40:00-05:00",
-      "status": "booked",
-      "timezone": "America/New_York",
-      "title": "Flight to New Orleans",
-      "traveler": "Emanuel"
     },
     {
       "_recordId": 345,
@@ -2037,6 +1998,17 @@
       "startAt": "2026-12-12",
       "timezone": "America/Chicago",
       "title": "WTW Production"
+    },
+    {
+      "_recordId": 355,
+      "allDay": false,
+      "details": "",
+      "endAt": "2026-12-02T14:00:00-06:00",
+      "location": "",
+      "owner": "Emanuel",
+      "startAt": "2026-12-02T13:00:00-06:00",
+      "timezone": "America/Chicago",
+      "title": "Meeting w/ B Johnson"
     }
   ],
   "capturedAt": "2026-09-20T21:15:26-04:00",
@@ -4165,30 +4137,6 @@
       "status": "booked",
       "timezone": "America/Los_Angeles",
       "title": "Flight to LFT",
-      "traveler": "Emanuel"
-    },
-    {
-      "_recordId": 342,
-      "details": "Confirmation #HCN3TF\nDelta Air Lines DL1547\nDelta Air Lines DL0371",
-      "endAt": "2026-12-04T12:41:00-05:00",
-      "endTimezone": "America/New_York",
-      "location": null,
-      "startAt": "2026-12-04T05:20:00-06:00",
-      "status": "booked",
-      "timezone": "America/Chicago",
-      "title": "Flight to New York",
-      "traveler": "Emanuel"
-    },
-    {
-      "_recordId": 344,
-      "details": "Confirmation #HCN3TF\nDelta Air Lines DL2411",
-      "endAt": "2026-12-06T11:18:00-06:00",
-      "endTimezone": "America/Chicago",
-      "location": null,
-      "startAt": "2026-12-06T08:40:00-05:00",
-      "status": "booked",
-      "timezone": "America/New_York",
-      "title": "Flight to New Orleans",
       "traveler": "Emanuel"
     },
     {
