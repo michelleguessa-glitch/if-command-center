@@ -2020,6 +2020,17 @@
       "startAt": "2026-12-04T11:00:00-05:00",
       "timezone": "America/New_York",
       "title": "Meeting w/ Pastor Brandon Gatson"
+    },
+    {
+      "_recordId": 357,
+      "allDay": false,
+      "details": "",
+      "endAt": "2026-12-16T15:00:00-06:00",
+      "location": "",
+      "owner": "Emanuel",
+      "startAt": "2026-12-16T14:00:00-06:00",
+      "timezone": "America/Chicago",
+      "title": "Meeting w/ Pastor Israel"
     }
   ],
   "capturedAt": "2026-09-20T21:15:26-04:00",
