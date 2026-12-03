@@ -2009,6 +2009,17 @@
       "startAt": "2026-12-02T13:00:00-06:00",
       "timezone": "America/Chicago",
       "title": "Meeting w/ B Johnson"
+    },
+    {
+      "_recordId": 356,
+      "allDay": false,
+      "details": "Pastor Brandon Gatson \u2014 Christ Culture Church, Louisville, KY",
+      "endAt": "2026-12-04T12:00:00-05:00",
+      "location": "",
+      "owner": "Emanuel",
+      "startAt": "2026-12-04T11:00:00-05:00",
+      "timezone": "America/New_York",
+      "title": "Meeting w/ Pastor Brandon Gatson"
     }
   ],
   "capturedAt": "2026-09-20T21:15:26-04:00",
