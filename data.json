@@ -3420,6 +3420,24 @@
       "period": "2026-03",
       "source": "David C. Cook Publishing",
       "updatedAt": "2026-09-25T22:59:15.220Z"
+    },
+    {
+      "_recordId": 358,
+      "amount": 2000,
+      "category": "Booking income",
+      "id": "revenue:christ-culture-church:2026-11:booking",
+      "notes": "Paid Nov 7, 2026 at 1:03 AM by ACH Direct Debit. Invoice INV-000004, 'IFE Christ Culture Church 2026' \u2014 status Succeeded in HighLevel.",
+      "period": "2026-11",
+      "source": "Christ Culture Church"
+    },
+    {
+      "_recordId": 359,
+      "amount": 2500,
+      "category": "Booking income",
+      "id": "revenue:ccc-atlanta:2026-10:booking",
+      "notes": "Paid Oct 18, 2026 \u2014 manual payment from Samu'l Collier, status Succeeded in HighLevel. CCC Atlanta booking, Pastor Sam, Oct 18, 2026.",
+      "period": "2026-10",
+      "source": "CCC Atlanta"
     }
   ],
   "latestUpdateAt": "2026-10-23T23:56:52.292Z",
@@ -3861,7 +3879,7 @@
     }
   ],
   "revenueSummary": {
-    "received": 63500,
+    "received": 68000,
     "year": 2026
   },
   "rollout": [
