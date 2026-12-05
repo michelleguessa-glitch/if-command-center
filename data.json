@@ -1047,15 +1047,16 @@
       "endDate": "2026-07-19",
       "excludedFromRevenue": true,
       "fee": "4,000",
-      "fullPaymentReceived": true,
+      "fullPaymentReceived": false,
       "id": 48,
       "kind": "ife",
-      "notes": null,
+      "notes": "Event was canceled \u2014 did not happen. Confirmed by Michelle Dec 5, 2026.",
       "startDate": "2026-07-19",
       "state": "GA",
-      "status": "completed",
+      "status": "cancelled",
       "struckThrough": true,
       "timeLabel": null,
+      "timezone": "America/New_York",
       "title": "Breathe Church",
       "topic": null,
       "updatedAt": "2026-09-25T23:03:04.457Z",
@@ -3438,6 +3439,24 @@
       "notes": "Paid Oct 18, 2026 \u2014 manual payment from Samu'l Collier, status Succeeded in HighLevel. CCC Atlanta booking, Pastor Sam, Oct 18, 2026.",
       "period": "2026-10",
       "source": "CCC Atlanta"
+    },
+    {
+      "_recordId": 360,
+      "amount": 3000,
+      "category": "Booking income",
+      "id": "revenue:sharon-baptist-church:2026-10:booking",
+      "notes": "Paid in full upon arrival \u2014 confirmed by Michelle Dec 5, 2026. Sharon Baptist Church, Oct 11, 2026.",
+      "period": "2026-10",
+      "source": "Sharon Baptist Church"
+    },
+    {
+      "_recordId": 361,
+      "amount": 5000,
+      "category": "Booking income",
+      "id": "revenue:liberty-university:2026-10:booking",
+      "notes": "Paid in full via check upon arrival \u2014 confirmed by Michelle Dec 5, 2026. IFE + Liberty University, Oct 25, 2026.",
+      "period": "2026-10",
+      "source": "Liberty University"
     }
   ],
   "latestUpdateAt": "2026-10-23T23:56:52.292Z",
@@ -3879,7 +3898,7 @@
     }
   ],
   "revenueSummary": {
-    "received": 68000,
+    "received": 76000,
     "year": 2026
   },
   "rollout": [
