@@ -2033,6 +2033,34 @@
       "startAt": "2026-12-16T14:00:00-06:00",
       "timezone": "America/Chicago",
       "title": "Meeting w/ Pastor Israel"
+    },
+    {
+      "_recordId": 365,
+      "allDay": false,
+      "details": "Confirmation #KZRTLO\nAmerican Airlines\nOperated by Envoy Air as American Eagle\n\nLFT to DFW\nThu, Dec 10, 2026\n5:27 PM \u2192 7:15 PM",
+      "endAt": "2026-12-10T19:15:00-06:00",
+      "endTimezone": "America/Chicago",
+      "location": "Lafayette (LFT) \u2192 Dallas/Fort Worth (DFW)",
+      "owner": "Emanuel",
+      "startAt": "2026-12-10T17:27:00-06:00",
+      "status": "booked",
+      "timezone": "America/Chicago",
+      "title": "Flight to DFW",
+      "traveler": "Emanuel"
+    },
+    {
+      "_recordId": 366,
+      "allDay": false,
+      "details": "Confirmation #KZRTLO\nAmerican Airlines\nOperated by Skywest Airlines as American Eagle\n\nDFW to LFT\nSun, Dec 13, 2026\n8:30 AM \u2192 10:05 AM",
+      "endAt": "2026-12-13T10:05:00-06:00",
+      "endTimezone": "America/Chicago",
+      "location": "Dallas/Fort Worth (DFW) \u2192 Lafayette (LFT)",
+      "owner": "Emanuel",
+      "startAt": "2026-12-13T08:30:00-06:00",
+      "status": "booked",
+      "timezone": "America/Chicago",
+      "title": "Flight to LFT",
+      "traveler": "Emanuel"
     }
   ],
   "capturedAt": "2026-09-20T21:15:26-04:00",
@@ -4230,6 +4258,30 @@
       "status": "booked",
       "timezone": "America/New_York",
       "title": "Flight to Lafayette",
+      "traveler": "Emanuel"
+    },
+    {
+      "_recordId": 363,
+      "details": "Confirmation #KZRTLO\nAmerican Airlines\nOperated by Envoy Air as American Eagle\n\nLFT to DFW\nThu, Dec 10, 2026\n5:27 PM \u2192 7:15 PM",
+      "endAt": "2026-12-10T19:15:00-06:00",
+      "endTimezone": "America/Chicago",
+      "location": "Lafayette (LFT) \u2192 Dallas/Fort Worth (DFW)",
+      "startAt": "2026-12-10T17:27:00-06:00",
+      "status": "booked",
+      "timezone": "America/Chicago",
+      "title": "Flight to DFW",
+      "traveler": "Emanuel"
+    },
+    {
+      "_recordId": 364,
+      "details": "Confirmation #KZRTLO\nAmerican Airlines\nOperated by Skywest Airlines as American Eagle\n\nDFW to LFT\nSun, Dec 13, 2026\n8:30 AM \u2192 10:05 AM",
+      "endAt": "2026-12-13T10:05:00-06:00",
+      "endTimezone": "America/Chicago",
+      "location": "Dallas/Fort Worth (DFW) \u2192 Lafayette (LFT)",
+      "startAt": "2026-12-13T08:30:00-06:00",
+      "status": "booked",
+      "timezone": "America/Chicago",
+      "title": "Flight to LFT",
       "traveler": "Emanuel"
     }
   ]
