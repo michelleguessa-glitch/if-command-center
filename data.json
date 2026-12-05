@@ -994,18 +994,19 @@
       "contactName": "Pastor Lou",
       "contactPhone": "757-525-0202",
       "createdAt": "2026-09-20T19:39:11.000Z",
-      "depositAmount": null,
-      "depositStatus": "not_set",
+      "depositAmount": "1,000",
+      "depositStatus": "paid",
       "endDate": null,
       "fee": "2,000",
-      "fullPaymentReceived": true,
+      "fullPaymentReceived": false,
       "id": 46,
       "kind": "ife",
-      "notes": null,
+      "notes": "Paid 50% deposit ($1,000). Event was postponed for a later date \u2014 confirmed by Michelle Dec 5, 2026.",
       "startDate": "2026-06-26",
       "state": "VA",
-      "status": "completed",
+      "status": "postponed",
       "timeLabel": null,
+      "timezone": "America/New_York",
       "title": "Rock City Church",
       "topic": null,
       "updatedAt": "2026-09-20T19:39:11.000Z",
@@ -3457,6 +3458,15 @@
       "notes": "Paid in full via check upon arrival \u2014 confirmed by Michelle Dec 5, 2026. IFE + Liberty University, Oct 25, 2026.",
       "period": "2026-10",
       "source": "Liberty University"
+    },
+    {
+      "_recordId": 362,
+      "amount": 2000,
+      "category": "Booking income",
+      "id": "revenue:motivation-church:2026-10:booking",
+      "notes": "Paid in full $2,000 \u2014 confirmed by Michelle Dec 5, 2026. Motivation Church, Boston, Oct 24, 2026.",
+      "period": "2026-10",
+      "source": "Motivation Church"
     }
   ],
   "latestUpdateAt": "2026-10-23T23:56:52.292Z",
@@ -3898,7 +3908,7 @@
     }
   ],
   "revenueSummary": {
-    "received": 76000,
+    "received": 77000,
     "year": 2026
   },
   "rollout": [
