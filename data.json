@@ -1361,7 +1361,7 @@
       "allDay": false,
       "createdAt": "2026-09-20T14:38:25.955Z",
       "details": "Albaner Eugene Jr Conference.\n\nIFE breakout 'Silently Deconstructing'.\n\nFriday evening: VIP Experience",
-      "endAt": "2026-12-11T19:00:00-06:00",
+      "endAt": null,
       "id": 11,
       "location": "Freedom Church, 2435 E. Hebron Pkwy., Carrollton, Texas",
       "owner": "Emanuel",
