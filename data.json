@@ -2075,12 +2075,12 @@
     },
     {
       "_recordId": 370,
-      "allDay": true,
-      "details": "Four Points by Sheraton Plano, 6624 Communications Parkway, Plano, TX 75024.\n\nGuest: Emanuel Lambert.\n\nCheck-in: Thu Dec 10, 2026 after 7:15 PM arrival at DFW.\n\nCheck-out: Sun Dec 13, 2026 early morning for 8:30 AM flight to LFT.\n\nRoom covered by the church/host (What's The Word / Albaner Eugene Jr Conference, Freedom Church, Dec 11\u201312).",
+      "allDay": false,
+      "details": "Four Points by Sheraton Plano, 6624 Communications Parkway, Plano, TX 75024.\n\nGuest: Emanuel Lambert.\n\nCheck-in: Thu Dec 10, 2026 about 8:00 PM CT (after 7:15 PM arrival at DFW).\n\nCheck-out: Sun Dec 13, 2026 early morning for 8:30 AM flight to LFT.\n\nRoom covered by the church/host (What's The Word / Albaner Eugene Jr Conference, Freedom Church, Dec 11\u201312).",
       "endAt": "2026-12-13",
       "location": "Four Points by Sheraton Plano, 6624 Communications Parkway, Plano, TX 75024",
       "owner": "Emanuel",
-      "startAt": "2026-12-10",
+      "startAt": "2026-12-10T20:00:00-06:00",
       "timezone": "America/Chicago",
       "title": "Hotel: Four Points by Sheraton Plano",
       "traveler": "Emanuel"
@@ -4319,10 +4319,10 @@
     },
     {
       "_recordId": 369,
-      "details": "Four Points by Sheraton Plano, 6624 Communications Parkway, Plano, TX 75024.\n\nGuest: Emanuel Lambert.\n\nCheck-in: Thu Dec 10, 2026 after 7:15 PM arrival at DFW.\n\nCheck-out: Sun Dec 13, 2026 early morning for 8:30 AM flight to LFT.\n\nRoom covered by the church/host (What's The Word / Albaner Eugene Jr Conference, Freedom Church, Dec 11\u201312).",
+      "details": "Four Points by Sheraton Plano, 6624 Communications Parkway, Plano, TX 75024.\n\nGuest: Emanuel Lambert.\n\nCheck-in: Thu Dec 10, 2026 about 8:00 PM CT (after 7:15 PM arrival at DFW).\n\nCheck-out: Sun Dec 13, 2026 early morning for 8:30 AM flight to LFT.\n\nRoom covered by the church/host (What's The Word / Albaner Eugene Jr Conference, Freedom Church, Dec 11\u201312).",
       "endAt": "2026-12-13",
       "location": "Four Points by Sheraton Plano, 6624 Communications Parkway, Plano, TX 75024",
-      "startAt": "2026-12-10",
+      "startAt": "2026-12-10T20:00:00-06:00",
       "status": "booked",
       "timezone": "America/Chicago",
       "title": "Hotel: Four Points by Sheraton Plano",
