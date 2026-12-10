@@ -277,7 +277,7 @@
       "startDate": "2026-12-11",
       "state": "TX",
       "status": "pending",
-      "timeLabel": null,
+      "timeLabel": "7:00 PM CT",
       "timezone": "America/Chicago",
       "title": "Albaner Eugene Jr Conference (WTW Production)",
       "topic": "Curious Conversations & Q&A \u2014 Silent Deconstruction",
@@ -1242,7 +1242,7 @@
       "startDate": "2026-12-12",
       "state": "TX",
       "status": "pending",
-      "timeLabel": null,
+      "timeLabel": "11:00 AM\u20131:00 PM, 6:30\u20139:30 PM CT",
       "timezone": "America/Chicago",
       "title": "Albaner Eugene Jr Conference (WTW Production)",
       "topic": "Curious Conversations & Q&A \u2014 Silent Deconstruction",
@@ -1358,14 +1358,14 @@
     },
     {
       "_recordId": 56,
-      "allDay": true,
+      "allDay": false,
       "createdAt": "2026-09-20T14:38:25.955Z",
       "details": "Albaner Eugene Jr Conference.\n\nIFE breakout 'Silently Deconstructing'.\n\nFriday evening: VIP Experience",
-      "endAt": "2026-12-12",
+      "endAt": "2026-12-11T19:00:00-06:00",
       "id": 11,
       "location": "Freedom Church, 2435 E. Hebron Pkwy., Carrollton, Texas",
       "owner": "Emanuel",
-      "startAt": "2026-12-11",
+      "startAt": "2026-12-11T19:00:00-06:00",
       "timezone": "America/Chicago",
       "title": "WTW Production",
       "updatedAt": "2026-09-20T14:38:25.955Z"
@@ -1992,12 +1992,12 @@
     },
     {
       "_recordId": 354,
-      "allDay": true,
-      "details": "Albaner Eugene Jr Conference.\n\nIFE breakout 'Silently Deconstructing'.\n\nSaturday morning: VIP Breakout Sessions\n\nSaturday evening: Main Production (General Admission)",
-      "endAt": "2026-12-13",
+      "allDay": false,
+      "details": "Albaner Eugene Jr Conference.\n\nIFE breakout 'Silently Deconstructing'.\n\nSaturday morning: VIP Breakout Sessions",
+      "endAt": "2026-12-12T13:00:00-06:00",
       "location": "Freedom Church, 2435 E. Hebron Pkwy., Carrollton, Texas",
       "owner": "Emanuel",
-      "startAt": "2026-12-12",
+      "startAt": "2026-12-12T11:00:00-06:00",
       "timezone": "America/Chicago",
       "title": "WTW Production"
     },
@@ -2060,6 +2060,29 @@
       "status": "booked",
       "timezone": "America/Chicago",
       "title": "Flight to LFT",
+      "traveler": "Emanuel"
+    },
+    {
+      "_recordId": 368,
+      "allDay": false,
+      "details": "Albaner Eugene Jr Conference.\n\nSaturday evening: Main Production (General Admission)",
+      "endAt": "2026-12-12T21:30:00-06:00",
+      "location": "Freedom Church, 2435 E. Hebron Pkwy., Carrollton, Texas",
+      "owner": "Emanuel",
+      "startAt": "2026-12-12T18:30:00-06:00",
+      "timezone": "America/Chicago",
+      "title": "WTW Production"
+    },
+    {
+      "_recordId": 370,
+      "allDay": true,
+      "details": "Four Points by Sheraton Plano, 6624 Communications Parkway, Plano, TX 75024.\n\nGuest: Emanuel Lambert.\n\nCheck-in: Thu Dec 10, 2026 after 7:15 PM arrival at DFW.\n\nCheck-out: Sun Dec 13, 2026 early morning for 8:30 AM flight to LFT.\n\nRoom covered by the church/host (What's The Word / Albaner Eugene Jr Conference, Freedom Church, Dec 11\u201312).",
+      "endAt": "2026-12-13",
+      "location": "Four Points by Sheraton Plano, 6624 Communications Parkway, Plano, TX 75024",
+      "owner": "Emanuel",
+      "startAt": "2026-12-10",
+      "timezone": "America/Chicago",
+      "title": "Hotel: Four Points by Sheraton Plano",
       "traveler": "Emanuel"
     }
   ],
@@ -4292,6 +4315,17 @@
       "status": "booked",
       "timezone": "America/Chicago",
       "title": "Flight to LFT",
+      "traveler": "Emanuel"
+    },
+    {
+      "_recordId": 369,
+      "details": "Four Points by Sheraton Plano, 6624 Communications Parkway, Plano, TX 75024.\n\nGuest: Emanuel Lambert.\n\nCheck-in: Thu Dec 10, 2026 after 7:15 PM arrival at DFW.\n\nCheck-out: Sun Dec 13, 2026 early morning for 8:30 AM flight to LFT.\n\nRoom covered by the church/host (What's The Word / Albaner Eugene Jr Conference, Freedom Church, Dec 11\u201312).",
+      "endAt": "2026-12-13",
+      "location": "Four Points by Sheraton Plano, 6624 Communications Parkway, Plano, TX 75024",
+      "startAt": "2026-12-10",
+      "status": "booked",
+      "timezone": "America/Chicago",
+      "title": "Hotel: Four Points by Sheraton Plano",
       "traveler": "Emanuel"
     }
   ]
