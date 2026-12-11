@@ -2084,6 +2084,17 @@
       "timezone": "America/Chicago",
       "title": "Hotel: Four Points by Sheraton Plano",
       "traveler": "Emanuel"
+    },
+    {
+      "_recordId": 371,
+      "allDay": false,
+      "details": "[Join Zoom Meeting](https://us04web.zoom.us/j/3871987741?pwd=ynUhTfT8ihUpnBFKOKNZmQ7C2u3Orb.1&omn=74264229014)\n\nMeeting ID: 387 198 7741\n\nPasscode: Onduty\n\nInvitee: executiveadmin@nlcse.org",
+      "endAt": null,
+      "location": "Zoom (Remote)",
+      "owner": "Emanuel",
+      "startAt": "2027-01-05T13:00:00-06:00",
+      "timezone": "America/Chicago",
+      "title": "Meeting w/ Pastor Jermone Glenn"
     }
   ],
   "capturedAt": "2026-09-20T21:15:26-04:00",
