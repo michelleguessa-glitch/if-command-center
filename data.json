@@ -2095,6 +2095,28 @@
       "startAt": "2027-01-05T13:00:00-06:00",
       "timezone": "America/Chicago",
       "title": "Meeting w/ Pastor Jermone Glenn"
+    },
+    {
+      "_recordId": 372,
+      "allDay": false,
+      "details": "Meeting with Don J from Bishop Jake\u2019s Church.",
+      "endAt": null,
+      "location": null,
+      "owner": "Emanuel",
+      "startAt": "2026-12-15T13:00:00-06:00",
+      "timezone": "America/Chicago",
+      "title": "Meeting with Don J"
+    },
+    {
+      "_recordId": 373,
+      "allDay": false,
+      "details": "Meeting with Concepts from Morgan State.",
+      "endAt": null,
+      "location": null,
+      "owner": "Emanuel",
+      "startAt": "2026-12-21T14:00:00-05:00",
+      "timezone": "America/New_York",
+      "title": "Meeting with Concepts from Morgan State"
     }
   ],
   "capturedAt": "2026-09-20T21:15:26-04:00",
