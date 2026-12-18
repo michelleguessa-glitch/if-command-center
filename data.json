@@ -1247,6 +1247,20 @@
       "title": "Albaner Eugene Jr Conference (WTW Production)",
       "topic": "Curious Conversations & Q&A \u2014 Silent Deconstruction",
       "venue": "Freedom Church, 2435 E. Hebron Pkwy., Carrollton, Texas"
+    },
+    {
+      "_recordId": 375,
+      "city": "Atlanta",
+      "endDate": "2027-03-21",
+      "kind": "ife",
+      "notes": "All day for now.",
+      "startDate": "2027-03-21",
+      "state": "GA",
+      "status": "confirmed",
+      "timeLabel": "All day",
+      "timezone": "America/New_York",
+      "title": "IFE + Podcast at CCC ATL",
+      "venue": "CCC ATL"
     }
   ],
   "calendar": [
@@ -2128,6 +2142,17 @@
       "startAt": "2026-12-17T15:00:00-06:00",
       "timezone": "America/Chicago",
       "title": "Meeting with J. Flowers"
+    },
+    {
+      "_recordId": 376,
+      "allDay": true,
+      "details": "All day for now.",
+      "endAt": "2027-03-22",
+      "location": "CCC ATL",
+      "owner": "Emanuel",
+      "startAt": "2027-03-21",
+      "timezone": "America/New_York",
+      "title": "IFE + Podcast at CCC ATL"
     }
   ],
   "capturedAt": "2026-09-20T21:15:26-04:00",
