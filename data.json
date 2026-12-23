@@ -3360,6 +3360,20 @@
       "organization": "Jesus Calling",
       "phone": "",
       "role": "Jesus Calling team contact"
+    },
+    {
+      "_recordId": 379,
+      "category": "church",
+      "city": null,
+      "email": "israel@harborchurchla.com",
+      "groupLabel": null,
+      "linkedBookingId": null,
+      "mediaType": null,
+      "name": "Harbor Church LA",
+      "notes": "Title: Pastor\nName: Israel Solomon\nPhone: \nEmail: israel@harborchurchla.com\nLocation: \n\nTitle: Admin\nName: Alyssa\nPhone: \nEmail: alyssa@harborchurchla.com\nLocation: ",
+      "organization": "Harbor Church LA",
+      "phone": null,
+      "role": null
     }
   ],
   "dailyTasks": [
