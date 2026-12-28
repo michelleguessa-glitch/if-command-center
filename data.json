@@ -2175,6 +2175,17 @@
       "startAt": "2026-12-23T14:00:00-06:00",
       "timezone": "America/Chicago",
       "title": "Emanuel + Pastor Israel Solomon"
+    },
+    {
+      "_recordId": 380,
+      "allDay": false,
+      "details": "CCC, Philadelphia.",
+      "endAt": null,
+      "location": "CCC, Philadelphia",
+      "owner": "Emanuel",
+      "startAt": "2027-01-06T13:00:00-05:00",
+      "timezone": "America/New_York",
+      "title": "Meeting w/Pastor Ernest Daniels"
     }
   ],
   "capturedAt": "2026-09-20T21:15:26-04:00",
