@@ -2186,6 +2186,28 @@
       "startAt": "2027-01-06T12:00:00-06:00",
       "timezone": "America/Chicago",
       "title": "Meeting w/Pastor Ernest Daniels"
+    },
+    {
+      "_recordId": 381,
+      "allDay": false,
+      "details": "",
+      "endAt": "2027-01-06T12:00:00-06:00",
+      "location": "",
+      "owner": "Emanuel",
+      "startAt": "2027-01-06T11:00:00-06:00",
+      "timezone": "America/Chicago",
+      "title": "Meeting w/Pastor Keyshawn Joseph"
+    },
+    {
+      "_recordId": 382,
+      "allDay": false,
+      "details": "",
+      "endAt": "2027-01-14T14:00:00-06:00",
+      "location": "",
+      "owner": "Emanuel",
+      "startAt": "2027-01-14T13:00:00-06:00",
+      "timezone": "America/Chicago",
+      "title": "Meeting w/Pastor Kendall McDowell"
     }
   ],
   "capturedAt": "2026-09-20T21:15:26-04:00",
