@@ -2219,6 +2219,28 @@
       "startAt": "2027-01-06T14:15:00-06:00",
       "timezone": "America/Chicago",
       "title": "Meeting w/Pastor Cyrus Dixon"
+    },
+    {
+      "_recordId": 384,
+      "allDay": false,
+      "details": "",
+      "endAt": "2027-01-08T12:00:00-06:00",
+      "location": "",
+      "owner": "Emanuel",
+      "startAt": "2027-01-08T11:00:00-06:00",
+      "timezone": "America/Chicago",
+      "title": "Meeting w/Pastor C"
+    },
+    {
+      "_recordId": 385,
+      "allDay": false,
+      "details": "",
+      "endAt": "2026-12-31T11:00:00-06:00",
+      "location": "",
+      "owner": "Emanuel",
+      "startAt": "2026-12-31T10:00:00-06:00",
+      "timezone": "America/Chicago",
+      "title": "Meeting w/Pastor Goodwin"
     }
   ],
   "capturedAt": "2026-09-20T21:15:26-04:00",
