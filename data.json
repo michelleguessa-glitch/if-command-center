@@ -2179,12 +2179,12 @@
     {
       "_recordId": 380,
       "allDay": false,
-      "details": "CCC, Philadelphia.",
-      "endAt": "2027-01-06T14:00:00-05:00",
-      "location": "CCC, Philadelphia",
+      "details": "Phone conversation.",
+      "endAt": "2027-01-06T13:00:00-06:00",
+      "location": "Phone",
       "owner": "Emanuel",
-      "startAt": "2027-01-06T13:00:00-05:00",
-      "timezone": "America/New_York",
+      "startAt": "2027-01-06T12:00:00-06:00",
+      "timezone": "America/Chicago",
       "title": "Meeting w/Pastor Ernest Daniels"
     }
   ],
